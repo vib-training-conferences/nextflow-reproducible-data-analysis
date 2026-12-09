@@ -42,7 +42,7 @@ All the docker containers we will need are already publicly available, so don’
 ```{note}
 The following docker containers will work well with Nextflow for the pipeline you're going to create:
   - fastqc: `biocontainers/fastqc:v0.11.9_cv8` 
-  - DADA2: `blekhmanlab/dada2:1.26.0` 
+  - DADA2: `quay.io/biocontainers/bioconductor-dada2:1.26.0--r42hf17093f_1` 
   - Python: `python:slim-bullseye` 
   - Cutadapt: `biocontainers/cutadapt:4.7--py310h4b81fae_1` 
 ```
@@ -114,7 +114,13 @@ To closely examine amplicon sequencing data and to extract the unique 16S sequen
 ```{image} ../img/nextflow/dendrogram.png
 :align: center
 ```
-The script takes the preprocessed forward & reverse reads (in no specific order) as input arguments on the command line.
+The script takes the preprocessed forward & reverse reads of **all** samples (in no specific order) as input arguments on the command line, e.g.:
+
+```bash
+reads2counts.r DC01_R1_trimmed.fastq DC01_R2_trimmed.fastq DC02_R1_trimmed.fastq DC02_R2_trimmed.fastq ...
+```
+
+The script recognises forward and reverse reads by `R1` and `R2` in the file names (e.g., `DC01_R1_trimmed.fastq` and `DC01_R2_trimmed.fastq`), so make sure the output files of your trimming process keep this in their names.
 
 ````{tab} Objective 6 
 Write and incorporate a process that executes this Rscript and outputs the `counts_matrix.csv` and `dendrogram.png` files.
