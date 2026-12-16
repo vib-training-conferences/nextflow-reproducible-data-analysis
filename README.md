@@ -2624,7 +2624,7 @@ The following docker containers will work well with Nextflow for the pipeline yo
 
 * fastqc: `biocontainers/fastqc:v0.11.9_cv8` 
 * multiqc: `multiqc/multiqc:v1.25.1`
-* DADA2: `blekhmanlab/dada2:1.26.0` 
+* DADA2: `quay.io/biocontainers/bioconductor-dada2:1.26.0--r42hf17093f_1` 
 * Python: `python:slim-bullseye` 
 * Fastp: `quay.io/biocontainers/fastp:1.0.1--heae3180_0`
 

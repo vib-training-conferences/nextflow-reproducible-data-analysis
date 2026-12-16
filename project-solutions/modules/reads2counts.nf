@@ -2,7 +2,7 @@
 
 process DADA2 {
     // DIRECTIVES: set the docker container, the directory to output to, and the amount of cpus to allocate to this process
-    container 'blekhmanlab/dada2:1.26.0'
+    container 'quay.io/biocontainers/bioconductor-dada2:1.26.0--r42hf17093f_1'
     publishDir {"${params.outdir}/dada2"}, mode: 'copy', overwrite: true
     cpus 4
 
