@@ -9,15 +9,19 @@ authors:
   family-names: Vannieuwkerke
   affiliation: UZ Ghent
   orcid: 0009-0003-5619-1555
+- given-names: Maria
+  family-names: Tsontaki
+  affiliation: VIB
+  orcid: https://orcid.org/0009-0003-8414-6241
 contact:
 - given-names: Alexander
   family-names: Botzki
   affiliation: VIB
   orcid: 0000-0001-6691-4233
 title: "Nextflow for reproducible and automated data analysis"
-version: v0.4.0
+version: v2026.12
 doi: ~
-date-released: 2025-08-10
+date-released: 2026-12-29
 keywords:
 - Nextflow
 - Data Analysis
@@ -29,4 +33,4 @@ abstract: "This hands-on training is designed to help you build scalable, reprod
 identifiers:
 - type: url
   value: https://github.com/vib-training-conferences/nextflow-reproducible-data-analysis
-  version: v2026.03
+  version: v2026.12
